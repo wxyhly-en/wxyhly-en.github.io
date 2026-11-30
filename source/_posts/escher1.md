@@ -43,7 +43,7 @@ You might say this model looks ugly, with all the surrounding patterns stretched
 When we use a wide-angle lens to adjust the angle to view the entire hyperboloid, at a special angle, the entire hyperboloid appears as a circle. That is, projecting from one point (similar to the north pole in stereographic projection):
 
 ![Screenshot from lecture video on josleys website](/img/josleys3.jpg)
-![Conformal disk model](http://www.josleys.com/htmlgalleries/Escher_hyp/Escher_circle_limit_4.jpg)
+![Conformal disk model](/img/josleys/Escher_circle_limit_4.jpg)
 
 Note that like stereographic projection, the projection is **angle-preserving (conformal)**, but this projection "swallows" the special direction reflecting Minkowski space, so the angles in the resulting disk are no longer hyperbolic angles, which is why we can clearly see equal angles. But projection changes the size of figures, meaning these figures are actually all the same size, but the projection makes objects appear smaller the closer they are to the edge of the disk. (Think of perspective projection in life: near large, far small) So this unit disk is actually an infinitely large world! This isn't hard to understand, because it's a projection of a hyperboloid, which is infinitely large; while spherical geometry is geometry on a finite closed space. Their essence is a kind of curved space.
 
@@ -53,8 +53,8 @@ From now on, we'll study the geometry within this disk. Lines in this space are 
 
 A single empty space is uninteresting and cannot visualize the space. So we can use the method of tessellation (tiling) to tile the entire hyperbolic space with polygons. **The result of tiling** is what you see in Escher's paintings. Of course, the edges of polygons in this world are all line segments in hyperbolic space, i.e., circular arcs.
 
-An article "[Hyperbolic Chamber](http://www.josleys.com/article_show.php?id=83)" on the website of josleys, one of the creators of "Dimensions," provides a way to visualize what beings in hyperbolic space see in their world: replace the edges of polygons with mirrors (mirrors are naturally circular arcs), and then a person standing inside can approximately experience the curved hyperbolic space. ![Image from www.josleys.com](http://www.josleys.com/articles/hyperbolic/Hyperbolic04C.png)
-![Image from www.josleys.com](http://www.josleys.com/articles/hyperbolic/Hyperbolic02C.jpg)
+An article "[Hyperbolic Chamber](http://www.josleys.com/article_show.php?id=83)" on the website of josleys, one of the creators of "Dimensions," provides a way to visualize what beings in hyperbolic space see in their world: replace the edges of polygons with mirrors (mirrors are naturally circular arcs), and then a person standing inside can approximately experience the curved hyperbolic space. ![Image from www.josleys.com](/img/josleys/Hyperbolic04C.png)
+![Image from www.josleys.com](/img/josleys/Hyperbolic02C.jpg)
 
 Of course, with two-dimensional hyperbolic space, there naturally comes three-dimensional, four-dimensional... Three-dimensional hyperbolic tessellation visualization can also use this kind of room. For more images, please visit [josleys' article](http://www.josleys.com/article_show.php?id=83).
 
@@ -90,7 +90,7 @@ Since conformal transformations of photos using complex numbers are interesting,
 - Through Möbius transformations, the interior of a unit circle can be transformed to a half-plane (you can think of a circle passing through the pole becoming a line), yielding the half-plane model.
 - The inverse hyperbolic tangent function transformation can transform the unit disk into an infinitely long strip, called the strip world: $$B(z)=\frac{4}{\pi}\mathrm{arctanh}(z)=\frac{2}{\pi}\ln\left(\frac{1+z}{1-z}\right).$$
 
-![Image from images.math.cnrs.fr - by josleys](http://images.math.cnrs.fr/IMG/jpg/Strip01.jpg)
+![Image from images.math.cnrs.fr - by josleys](/img/josleys/Strip01.jpg)
 
 - Finally, based on the strip world, we do an exponential transformation to get an annulus, called the ring world. There's a science fiction novel called "Ringworld." $$A(z)=\mathrm{e}^{\Large\frac{i2\pi(z+i)}{kP}}$$
 
