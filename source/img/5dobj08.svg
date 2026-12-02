@@ -104,24 +104,24 @@
     <text
        xml:space="preserve"
        style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;stroke-width:0.264583"
-       x="34.687683"
+       x="24.687683"
        y="144.16299"
        id="text20900"><tspan
          sodipodi:role="line"
          id="tspan20898"
          style="font-size:5.64444px;stroke-width:0.264583"
-         x="34.687683"
+         x="24.687683"
          y="144.16299">Tegum (rhombus)</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;stroke-width:0.264583"
-       x="88"
+       x="78"
        y="144.16299"
        id="text21928"><tspan
          sodipodi:role="line"
          id="tspan21926"
          style="font-size:5.64444px;stroke-width:0.264583"
-         x="88"
-         y="144.16299">Disphenoid</tspan></text>
+         x="78"
+         y="144.16299">Disphenoid (tetrahedron)</tspan></text>
   </g>
 </svg>
