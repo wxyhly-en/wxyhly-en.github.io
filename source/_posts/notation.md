@@ -1,5 +1,5 @@
 ---
-title: Various Shape Notations
+title: "4D Space(XVI): Various Shape Notations"
 index_img: /img/notation06.png
 date: 2026-12-01 00:19:08
 tags:
@@ -7,7 +7,7 @@ tags:
   - Geometry
   - Mathematics
 categories: 4D Space Series
-excerpt: High-dimensional shapes are rich, and many of them can be described by various notations. Let us use them as threads to try to understand 5D geometries.
+excerpt: High-dimensional shapes are rich, and many of them can be described by various notations. We'll also use them as threads to try to understand 5D geometries.
 ---
 
 High-dimensional shapes are rich, and many of them can be described by various notations. Let us use them as threads to explore higher-dimensional shapes, even attempting to understand some five-dimensional geometries.
