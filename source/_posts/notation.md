@@ -4,6 +4,7 @@ index_img: /img/notation06.png
 date: 2026-12-01 00:19:08
 tags:
   - 4D
+  - 5D
   - Geometry
   - Mathematics
 categories: 4D Space Series
@@ -298,7 +299,9 @@ Not all possible combinations are listed here, because a rhombus `<II>` and a sq
 | `([II]II)` | Dicrind | Intersection of two perpendicular spherinders; a double-sphere convex hull in the xyz/yzw orientation; also a square crind revolved about its central square |
 | `([II][II])` | Duocrind | Intersection of cubinders in the xz, yz, xw, and yw directions |
 
-The final shape, the **Duocrind**, is the weird rolling object left in [the previous article](/archives/crind/#Duocrind). It is difficult to understand with the usual 1D-time cross-section animation, but 2D-time cross-section animation makes it much easier. The next article will continue with 5D bracketopes. They have more possible combinations, and imagining their rolling will be an even greater challenge.
+The final shape, the **Duocrind**, is the weird rolling object left in [the previous article](/archives/crind/#Duocrind). It is difficult to understand with the usual 1D-time cross-section animation, but a 2+2-dimensional decomposition cross-section makes it much easier: After choosing a point in the xy-plane, the shape in the zw-plane changes accordingly. The Duocrind changes according to the following rule: imagine a fixed-size square in the xy-plane. As long as the chosen point lies inside that square, the corresponding shape in the zw-plane is also a square. The scale of the zw-plane square varies according to the thickness of a crind: project the crind onto the xy-plane as a square, and use its thickness in the projection direction as the scale factor of the square in the zw-plane.
+
+The next article will continue with 5D bracketopes. They have more possible combinations, and imagining their rolling will be an even greater challenge.
 
 ## Brick Products
 
@@ -347,4 +350,4 @@ What about more complicated cases? For example, what is the dodecahedron of a do
 
 ## Other Notations
 
-The geometry of higher-dimensional shapes is extremely rich, far beyond the systems mentioned here. Applying tapering, spheration, and extrusion to points produces Rotopes. This also creates unusual shapes with holes, such as toric pyramids. The Rotopes definition is highly heterogeneous and includes all toratopes as a subset. A subset called Tapertopes consists of shapes generated from n-spheres and the Cartesian product and tapering. Removing tapering and allowing only spheres and Cartesian products gives Rotatopes. There are also notation systems combining bracketopes and toratopes, allowing different norms to apply spheration to shapes and obtain “square” torii. Unfortunately, many pages on the higherspace site were never backed up, and I could no longer find them while writing this article...
+The geometry of higher-dimensional shapes is extremely rich, far beyond the notations mentioned here. Applying tapering, spheration, and extrusion to points produces Rotopes, the class that encompasses the largest variety of shapes. However, it also produces unusual shapes with holes, such as toric pyramids, making the Rotopes class rather heterogeneous; toratopes are among its subsets. Another subset, Tapertopes, are generated from n-spheres and the Cartesian product and tapering. If tapering is prohibited, allowing only n-spheres and Cartesian products, the resulting class is called Rotatopes. There are even notational systems combining bracketopes and toratopes: by convention, an asterisk is appended to the parentheses for spheration that forms a torus. ([A copy of the forum post is available here](https://web.archive.org/web/20250708211355/http://hi.gher.space/forum/viewtopic.php?f=24&t=2612).) These systems allow shapes to be spherated using different norms, producing boxy tori. For example, [this YouTube video shows various tiger-like shapes, including 16-cell-shaped, duocylindrical, and crindal examples](https://www.youtube.com/watch?v=0tnyZoEYyK4), and [this YouTube video also shows the triangular tiger, called "triger"](https://www.youtube.com/watch?v=sOYwtzwol94). Unfortunately, many pages on the higherspace site were never archived, and I could no longer find them while writing this article...
